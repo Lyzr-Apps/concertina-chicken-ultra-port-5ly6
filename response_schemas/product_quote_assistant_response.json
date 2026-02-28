@@ -1,0 +1,20 @@
+{
+  "agent_name": "Product & Quote Assistant",
+  "agent_id": "69a2ba091dd1f973b95dd7b6",
+  "description": "Answers visitor questions about concertina fencing wire and chicken mesh wire products, specifications, pricing guidance, company credentials, and manufacturing capabilities. Assists visitors in understanding product options and guides them toward submitting quote requests.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "answer": "string",
+    "product_mentioned": "string",
+    "suggest_quote": "boolean",
+    "category": "string"
+  },
+  "example_response": {
+    "answer": "The assistant's response to the visitor's question",
+    "product_mentioned": "Name of the product discussed, if any",
+    "suggest_quote": false,
+    "category": "Category of the query: product_info, pricing, company_info, quote_help, general"
+  }
+}

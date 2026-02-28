@@ -1,0 +1,47 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Visitor Chat Message",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "product_quote_agent",
+        "type": "Agent",
+        "label": "Product & Quote Assistant",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Agent Response",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "product_quote_agent"
+      },
+      {
+        "source": "product_quote_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "name": "Product & Quote Assistant",
+      "agent_id": "69a2ba091dd1f973b95dd7b6",
+      "description": "Answers visitor questions about concertina fencing wire and chicken mesh wire products, specifications, pricing guidance, company credentials, and manufacturing capabilities.",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "has_knowledge_base": true,
+      "rag_id": "69a2b9f6f572c99c0ffbef1d",
+      "rag_name": "concertwireproknowledgebase1lzb"
+    }
+  ]
+}

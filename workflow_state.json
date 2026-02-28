@@ -1,0 +1,12 @@
+{
+  "agents": [
+    {
+      "name": "Product & Quote Assistant",
+      "agent_id": "69a2ba091dd1f973b95dd7b6",
+      "type": "single",
+      "has_knowledge_base": true,
+      "rag_id": "69a2b9f6f572c99c0ffbef1d"
+    }
+  ],
+  "workflow": "single_agent"
+}
